@@ -1,4 +1,5 @@
 
 **Treinamentos** 
 
-[Invasão de Androide](https://sl.guardweb.com.br/android-hacking/?fbclid=IwAR1FHFm4mcVY6jJ6wMErKoEK3DPv9ph12gpcM7AcW4XqYb2-_jU2KAI7rCI) <br>
+1 - [Segurança da Informação e Hacking 1](https://www.udemy.com/course/seguranca-da-informacao-e-hacking/) <br>
+2 - [Segurança da Informação e Hacking 2](https://www.udemy.com/course/seguranca-da-informacao-e-hacking-2/) <br>
