@@ -15,8 +15,8 @@
 - Exibir as conexões do host <br>
 -- netstat
 
--- Exibir configurações do adaptador de rede <br>
-- ipconfig 
+- Exibir configurações do adaptador de rede <br>
+-- ipconfig 
 
 
 
