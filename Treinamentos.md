@@ -15,3 +15,5 @@ Obs: [Retorna a formação padrão.](https://github.com/Wanderson304/GSI-Gestao-
 5 - [Aprenda Web Hacking para Pentesters: Guia Prático](https://www.udemy.com/course/como-hackear-websites-para-pentesters-guia-pratico/) <br>
 6 - [Web Penetration Test](https://esecurity.com.br/cursos/pentest-web/) <br>
 8 - [Advanced Penetration Test](https://esecurity.com.br/cursos/advanced-penetration-test/) <br>
+
+Obs: [Retorna a formação padrão.](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informcao/wiki/1.0-Formação) <br> 
