@@ -1,4 +1,5 @@
 
 **Ferramentas diversas**
 
-[Nmap](https://nmap.org/zenmap/) - Penetração<br>
+[Zemap](https://nmap.org/zenmap/) - Ferramenta gráfica Penetração<br>
+[Nmap](https://nmap.org/) - Ferramenta cmd penetração<br>
