@@ -6,3 +6,4 @@
 [Kali Linux](https://www.kali.org/) - Sistema com recursos para hackers <br>
 [Shodan](https://www.shodan.io/) - Mecanismo de busca de vunerabilidade <br>
 [Havij]() - Usado para realizar varreduras de consultas SQL<br> 
+[Maltego](https://www.maltego.com/) - Ferramenta de investigação<br>
