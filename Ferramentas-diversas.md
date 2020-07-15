@@ -7,3 +7,4 @@
 [Shodan](https://www.shodan.io/) - Mecanismo de busca de vunerabilidade <br>
 [Havij]() - Usado para realizar varreduras de consultas SQL<br> 
 [Maltego](https://www.maltego.com/) - Ferramenta de investigação e exploração<br>
+[SSLSCAN](https://github.com/rbsec/sslscan) - Scanear certificado SSLS <br>
