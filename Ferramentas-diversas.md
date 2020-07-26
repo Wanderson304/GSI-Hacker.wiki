@@ -8,4 +8,4 @@
 [Havij]() - Usado para realizar varreduras de consultas SQL<br> 
 [Maltego](https://www.maltego.com/) - Ferramenta de investigação e exploração<br>
 [SSLSCAN](https://github.com/rbsec/sslscan) - Scanear certificado SSLS <br>
-[Hydra brute force](https://sempreupdate.com.br/introducao-ao-hydra-brute-force/) <br>
+[Hydra](https://sempreupdate.com.br/introducao-ao-hydra-brute-force/) - brute force<br>
