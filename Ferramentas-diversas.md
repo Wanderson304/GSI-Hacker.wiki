@@ -9,3 +9,4 @@
 [Maltego](https://www.maltego.com/) - Ferramenta de investigação e exploração<br>
 [SSLSCAN](https://github.com/rbsec/sslscan) - Scanear certificado SSLS <br>
 [Hydra](https://sempreupdate.com.br/introducao-ao-hydra-brute-force/) - brute force<br>
+[Hashcat](https://hashcat.net/hashcat/) - Quebrador de senha<br>
