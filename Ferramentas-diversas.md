@@ -10,3 +10,4 @@
 [SSLSCAN](https://github.com/rbsec/sslscan) - Scanear certificado SSLS <br>
 [Hydra](https://sempreupdate.com.br/introducao-ao-hydra-brute-force/) - brute force<br>
 [Hashcat](https://hashcat.net/hashcat/) - Quebrador de senha<br>
+[T50](https://tools.kali.org/stress-testing/t50) <br>
