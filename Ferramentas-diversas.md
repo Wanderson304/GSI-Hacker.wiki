@@ -11,4 +11,5 @@
 [Hydra](https://sempreupdate.com.br/introducao-ao-hydra-brute-force/) - brute force<br>
 [Hashcat](https://hashcat.net/hashcat/) - Quebrador de senha<br>
 [T50](https://tools.kali.org/stress-testing/t50) - Kit para DDOS e Ataques <br>
-[hping3](https://tools.kali.org/information-gathering/hping3) <br>
+[hping3](https://tools.kali.org/information-gathering/hping3) - Kit para DDOS e Ataques<br>
+..
