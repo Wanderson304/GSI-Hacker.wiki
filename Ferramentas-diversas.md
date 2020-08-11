@@ -13,4 +13,5 @@
 [T50](https://tools.kali.org/stress-testing/t50) - Kit para DDOS e Ataques <br>
 [hping3](https://tools.kali.org/information-gathering/hping3) - Kit para DDOS e Ataques<br>
 [Armitage](https://www.offensive-security.com/metasploit-unleashed/armitage-exploitation/) - METASPLOIT <br>
+[Setoolkit](https://nsworld.com.br/criando-phishing-com-setoolkit/) - Kit de ferramentas <br>
 ..
