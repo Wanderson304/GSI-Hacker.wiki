@@ -14,4 +14,5 @@
 [hping3](https://tools.kali.org/information-gathering/hping3) - Kit para DDOS e Ataques<br>
 [Armitage](https://www.offensive-security.com/metasploit-unleashed/armitage-exploitation/) - METASPLOIT <br>
 [Setoolkit](https://nsworld.com.br/criando-phishing-com-setoolkit/) - Kit de ferramentas METASPLOIT<br>
+[Dig](https://ipok.com.br/blog/usando-dig-para-pesquisas-de-dns-parte-1/) - Varredura de DNS <br>
 ..
