@@ -15,4 +15,4 @@
 [Armitage](https://www.offensive-security.com/metasploit-unleashed/armitage-exploitation/) - METASPLOIT <br>
 [Setoolkit](https://nsworld.com.br/criando-phishing-com-setoolkit/) - Kit de ferramentas METASPLOIT<br>
 [Dig](https://ipok.com.br/blog/usando-dig-para-pesquisas-de-dns-parte-1/) - Varredura de DNS <br>
-..
+[27 Top Cybersecurity Tools for 2020](https://cyberexperts.com/cybersecurity-tools/) <br>
