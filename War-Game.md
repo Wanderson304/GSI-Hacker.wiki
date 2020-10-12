@@ -1,5 +1,5 @@
 **War Game**
 
-**_Site para testar Habilidades de Hacker _**
+**_Site para testar Habilidades de Hacker_**
 
 [War Game]() <br>
