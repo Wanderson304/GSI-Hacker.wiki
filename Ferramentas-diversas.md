@@ -16,3 +16,4 @@
 [Setoolkit](https://nsworld.com.br/criando-phishing-com-setoolkit/) - Kit de ferramentas METASPLOIT<br>
 [Dig](https://ipok.com.br/blog/usando-dig-para-pesquisas-de-dns-parte-1/) - Varredura de DNS <br>
 [27 Top Cybersecurity Tools for 2020](https://cyberexperts.com/cybersecurity-tools/) <br>
+[Fsociety Hacking Tools Pack - A Penetration Testing Framework](https://hakin9.org/fsociety-hacking-tools-pack-a-penetration-testing-framework/?fbclid=IwAR11OMm8s7K_3IKGx2AOxYk4vye7DJLzg7VtVwInTJAzyq_XiOGOtDJkOnU) <br>
