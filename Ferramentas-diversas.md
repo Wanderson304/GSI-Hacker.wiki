@@ -18,4 +18,5 @@
 [27 Top Cybersecurity Tools for 2020](https://cyberexperts.com/cybersecurity-tools/) <br>
 [Fsociety Hacking Tools Pack - A Penetration Testing Framework](https://hakin9.org/fsociety-hacking-tools-pack-a-penetration-testing-framework/?fbclid=IwAR11OMm8s7K_3IKGx2AOxYk4vye7DJLzg7VtVwInTJAzyq_XiOGOtDJkOnU) <br>
 [Burp Suite](https://portswigger.net/burp) - Teste de segurança em WebSite <br>
-[hackingtool](https://hakin9.org/hackingtool-all-in-one-hacking-tool-for-hackers/?fbclid=IwAR1QutGwMv4AP_F7KSmJ3ECq3A30nn5hEzu1gQ279ggr4LXSgB0WzUr3w-4) <br> <br>
+[hackingtool](https://hakin9.org/hackingtool-all-in-one-hacking-tool-for-hackers/?fbclid=IwAR1QutGwMv4AP_F7KSmJ3ECq3A30nn5hEzu1gQ279ggr4LXSgB0WzUr3w-4) <br> 
+[BruteShark - A Network Analysis Tool](https://hakin9.org/brute-shark-a-network-analysis-tool/?fbclid=IwAR1GT-RWo7dNC-JLscwsrRlAAMEWnQkQ-iYY2fmCoR8arLulEhnCCaUe9yE) <br>
