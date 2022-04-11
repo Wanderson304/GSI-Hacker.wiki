@@ -21,3 +21,4 @@
 [hackingtool](https://hakin9.org/hackingtool-all-in-one-hacking-tool-for-hackers/?fbclid=IwAR1QutGwMv4AP_F7KSmJ3ECq3A30nn5hEzu1gQ279ggr4LXSgB0WzUr3w-4) <br> 
 [BruteShark - A Network Analysis Tool](https://hakin9.org/brute-shark-a-network-analysis-tool/?fbclid=IwAR1GT-RWo7dNC-JLscwsrRlAAMEWnQkQ-iYY2fmCoR8arLulEhnCCaUe9yE) <br>
 [Geodatatool](https://www.geodatatool.com/en/) - Localizar Endereço do IP<br>
+[JFscan](https://github.com/nullt3r/jfscan) - Scan de portas abertas
